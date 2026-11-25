@@ -1,0 +1,6 @@
+{
+  "name": "TelepromptCue",
+  "description": "Free online web teleprompter with WPM speed control, estimated video duration, camera eye-line margins, mirror mode for beam-splitter glass, and local script library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
