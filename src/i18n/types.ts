@@ -99,22 +99,19 @@ export interface TranslationDict {
     metaLine: string;
     notesHeading: string;
   };
-  ads: {
-    label: string;
-    slotTopComment: string;
-    slotBottomComment: string;
-    reservedText: string;
-  };
   gear: {
     heading: string;
     subheading: string;
     disclosure: string;
     ctaLabel: string;
+    priceNote: string;
     items: Array<{
+      thumbKey: 'mic' | 'light' | 'teleprompter' | 'tripod';
       category: string;
       name: string;
       spec: string;
-      url: string;
+      priceEur: string;
+      searchQuery: string;
     }>;
   };
   editorial: {

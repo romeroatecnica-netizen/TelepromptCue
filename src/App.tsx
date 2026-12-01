@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { AdSlot } from './components/AdSlot';
 import { EditorialSeoSection } from './components/EditorialSeoSection';
 import { Footer } from './components/Footer';
 import { GearAffiliateSection } from './components/GearAffiliateSection';
@@ -319,17 +318,11 @@ export default function App() {
               t={t}
             />
 
-            {/* Media.net Mid Ad Slot */}
-            <AdSlot placement="top" t={t} />
-
-            {/* Contextual Creator Gear Recommendations */}
+            {/* Contextual Creator Gear Recommendations (Amazon.es Affiliate) */}
             <GearAffiliateSection t={t} />
 
             {/* SEO Editorial Guide & Interactive FAQ */}
             <EditorialSeoSection t={t} />
-
-            {/* Media.net Bottom Ad Slot */}
-            <AdSlot placement="bottom" t={t} />
           </>
         ) : null}
 
